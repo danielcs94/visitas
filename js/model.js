@@ -46,7 +46,7 @@ const EVENT_LABELS = {
 };
 const PROJECT_NAMES = {
   'rutas-ab': 'Rutas A→B', 'rutas-noviciado': 'Rutas Noviciado', styleshop: 'StyleShop',
-  juegoderol: 'JuegoDeRol', tracker_ig: 'Tracker IG', 'madrid-no-descansa': 'Madrid No Descansa',
+  juegoderol: 'JuegoDeRol', tracker_ig: 'Tracker IG', 'canta-corazon': 'Canta Corazón',
 };
 export function eventLabel(path) {
   const p = path.replace(/^ab-/, '');
